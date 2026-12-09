@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2799,
       "digest": "sha256:7192ee104ba2d3e0d8e145f1804fa52c02bcf073c1cf06749c60f5d29eb10aa0",
-      "download_count": 39,
+      "download_count": 42,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6466982,
       "digest": "sha256:3f9fe46dd5d0d288f02d1804c30442aa91ec76e5d59d6bf046c3a1d7eedd8872",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6642639,
       "digest": "sha256:88e23938957cb11591ef656194ef502c41e7379a6c98c3e101e4b24c90925fb3",
-      "download_count": 45,
+      "download_count": 75,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6448491,
       "digest": "sha256:c8f2be073f33d50b2f8cc4a9425128bedec32347f36ca83879429945644fbbee",
-      "download_count": 41,
+      "download_count": 103,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6695622,
       "digest": "sha256:874f451d4c6eab9f9d0857bb453ceb5f471cc4f90dfa95397dd8c0b0244008ef",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv7.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 6803190,
       "digest": "sha256:de280107e368f1b8ed3195e52e09cc6fb950cea6837fc20757dd0abb36ed4996",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_i386.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 7095898,
       "digest": "sha256:e2d2c882cc46ae1e13bfd8c9aba29acfe74b1e3560b00214db50e7e5607437f6",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.deb"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 7311567,
       "digest": "sha256:3c51ade133e45258d1a63833bce82f396bff882463b36cc25f06ec3383bea445",
-      "download_count": 53,
+      "download_count": 84,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.rpm"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 7074274,
       "digest": "sha256:a22fbde0060bf79b801d753e5afa62db11d65332ac44110ffcd3618acdb26c6f",
-      "download_count": 213,
+      "download_count": 410,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6811455,
       "digest": "sha256:bb2eba1dabb0cc2f115343294330fab093e15d8b1eddd70f37cac8de1cc4580d",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_macos_aarch64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 6836187,
       "digest": "sha256:cc4ec00dcdb8ad7a2f1343bd471c7bc6ea8987aaaf635dd4e753a4eb60d3af21",
-      "download_count": 46,
+      "download_count": 49,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_aarch64.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 7373583,
       "digest": "sha256:bf79b4a5e9f17b416e3537ad54079a4bb3136dbfe7ab44f50b81b0869df98ae0",
-      "download_count": 38,
+      "download_count": 40,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_i386.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 7604190,
       "digest": "sha256:3c88645d69b5a75b7258beceed361df33923ac0deab50e7e51837f2b0f0022f9",
-      "download_count": 170,
+      "download_count": 189,
       "created_at": "2026-12-06T01:22:46Z",
       "updated_at": "2026-12-06T01:22:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_x86_64.zip"
