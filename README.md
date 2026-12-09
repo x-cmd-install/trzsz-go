@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,069 · **Forks**: 59 · **Open issues**: 70 · **Contributors**: 5
+- **Stars**: 1,069 · **Forks**: 59 · **Open issues**: 71 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 4 · **Open PRs**: 1 · **Closed issues**: 68 · **Open issues**: 2 · **Commits**: 179
+- **Releases**: 20 · **Merged PRs**: 4 · **Open PRs**: 1 · **Closed issues**: 68 · **Open issues**: 3 · **Commits**: 179
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-09 | 1 | 1 | 0 | 0 | 1 | 7 |
-| 90d | 2026-09-09 | 1 | 1 | 0 | 1 | 1 | 9 |
-| last180d | 2026-06-11 | 1 | 1 | 1 | 4 | 1 | 12 |
-| 360d | 2025-12-13 | 2 | 1 | 1 | 6 | 1 | 26 |
-| last720d | 2024-12-18 | 2 | 1 | 1 | 13 | 2 | 43 |
+| 30d | 2026-11-09 | 1 | 0 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-10 | 1 | 1 | 0 | 0 | 2 | 7 |
+| 90d | 2026-09-10 | 1 | 1 | 0 | 1 | 2 | 9 |
+| last180d | 2026-06-12 | 1 | 1 | 1 | 3 | 2 | 12 |
+| 360d | 2025-12-14 | 2 | 1 | 1 | 6 | 2 | 26 |
+| last720d | 2024-12-19 | 2 | 1 | 1 | 13 | 3 | 43 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:45:33Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:05:05Z._
