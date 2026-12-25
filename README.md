@@ -14,11 +14,11 @@ x install trzsz-go
 
 ## Code insight
 
-Total: **11,933** lines of code across **44** files in the top 5 languages.
+Total: **11,974** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,885 | 1,195 | 1,505 | 41 |
+| Go | 11,926 | 1,198 | 1,505 | 41 |
 | Makefile | 48 | 0 | 11 | 1 |
 | Markdown | 0 | 425 | 250 | 2 |
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.1` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-24
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 1,072 · **Forks**: 60 · **Open issues**: 71 · **Contributors**: 5
+- **Stars**: 1,072 · **Forks**: 61 · **Open issues**: 72 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 4 · **Open PRs**: 1 · **Closed issues**: 68 · **Open issues**: 3 · **Commits**: 179
+- **Releases**: 20 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 68 · **Open issues**: 4 · **Commits**: 180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 1 | 2 |
-| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 1 | 4 |
-| 90d | 2026-09-25 | 1 | 1 | 0 | 1 | 2 | 9 |
-| last180d | 2026-06-27 | 1 | 1 | 1 | 3 | 2 | 12 |
-| 360d | 2025-12-29 | 2 | 1 | 1 | 6 | 2 | 26 |
-| last720d | 2025-01-03 | 2 | 1 | 1 | 13 | 3 | 43 |
+| 30d | 2026-11-25 | 1 | 1 | 0 | 0 | 2 | 3 |
+| last60d | 2026-10-26 | 1 | 1 | 0 | 0 | 2 | 5 |
+| 90d | 2026-09-26 | 1 | 2 | 0 | 1 | 3 | 10 |
+| last180d | 2026-06-28 | 1 | 2 | 1 | 3 | 3 | 13 |
+| 360d | 2025-12-30 | 2 | 2 | 1 | 6 | 3 | 27 |
+| last720d | 2025-01-04 | 2 | 2 | 1 | 13 | 4 | 44 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:56:44Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:29Z._
