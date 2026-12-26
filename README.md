@@ -14,11 +14,11 @@ x install trzsz-go
 
 ## Code insight
 
-Total: **11,974** lines of code across **44** files in the top 5 languages.
+Total: **12,583** lines of code across **45** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,926 | 1,198 | 1,505 | 41 |
+| Go | 12,535 | 1,224 | 1,582 | 42 |
 | Makefile | 48 | 0 | 11 | 1 |
 | Markdown | 0 | 425 | 250 | 2 |
 
@@ -41,7 +41,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.1` (2026-12-06)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 30
 
 ## Popularity
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 68 · **Open issues**: 4 · **Commits**: 180
+- **Releases**: 20 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 3 · **Commits**: 182
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 0 | 0 | 2 | 3 |
-| last60d | 2026-10-26 | 1 | 1 | 0 | 0 | 2 | 5 |
-| 90d | 2026-09-26 | 1 | 2 | 0 | 1 | 3 | 10 |
-| last180d | 2026-06-28 | 1 | 2 | 1 | 3 | 3 | 13 |
-| 360d | 2025-12-30 | 2 | 2 | 1 | 6 | 3 | 27 |
-| last720d | 2025-01-04 | 2 | 2 | 1 | 13 | 4 | 44 |
+| 30d | 2026-11-26 | 1 | 1 | 0 | 1 | 1 | 5 |
+| last60d | 2026-10-27 | 1 | 1 | 0 | 1 | 1 | 7 |
+| 90d | 2026-09-27 | 1 | 2 | 0 | 2 | 2 | 12 |
+| last180d | 2026-06-29 | 1 | 2 | 1 | 4 | 2 | 15 |
+| 360d | 2025-12-31 | 2 | 2 | 1 | 7 | 2 | 29 |
+| last720d | 2025-01-05 | 2 | 2 | 1 | 14 | 3 | 46 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:29Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:38Z._
