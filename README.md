@@ -40,7 +40,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.2.1` (2026-12-06)
+- **Latest**: `v1.2.2` (2026-12-26)
 - **Last commit**: 2026-12-26
 - **Assets in release**: 30
 
@@ -50,53 +50,61 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 3 · **Commits**: 182
+- **Releases**: 21 · **Merged PRs**: 5 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 3 · **Commits**: 182
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 1 | 0 | 1 | 1 | 5 |
-| last60d | 2026-10-27 | 1 | 1 | 0 | 1 | 1 | 7 |
-| 90d | 2026-09-27 | 1 | 2 | 0 | 2 | 2 | 12 |
-| last180d | 2026-06-29 | 1 | 2 | 1 | 4 | 2 | 15 |
-| 360d | 2025-12-31 | 2 | 2 | 1 | 7 | 2 | 29 |
-| last720d | 2025-01-05 | 2 | 2 | 1 | 14 | 3 | 46 |
+| 30d | 2026-11-28 | 2 | 1 | 0 | 1 | 1 | 5 |
+| last60d | 2026-10-29 | 2 | 1 | 0 | 1 | 1 | 7 |
+| 90d | 2026-09-29 | 2 | 2 | 0 | 2 | 2 | 12 |
+| last180d | 2026-07-01 | 2 | 2 | 1 | 4 | 2 | 15 |
+| 360d | 2026-01-02 | 3 | 2 | 1 | 7 | 2 | 27 |
+| last720d | 2025-01-07 | 3 | 2 | 1 | 14 | 3 | 46 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [trzsz_1.2.1_android_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_android_aarch64.tar.gz) | 6.4 MiB | `native/linux/arm64` |
-| [trzsz_1.2.1_checksums.txt](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_checksums.txt) | 2.7 KiB | `other` |
-| [trzsz_1.2.1_freebsd_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_freebsd_aarch64.tar.gz) | 6.1 MiB | `native/linux/arm64` |
-| [trzsz_1.2.1_freebsd_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_freebsd_x86_64.tar.gz) | 6.7 MiB | `native/linux/x64` |
-| [trzsz_1.2.1_linux_aarch64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.deb) | 6.2 MiB | `native/linux/arm64` |
-| [trzsz_1.2.1_linux_aarch64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.rpm) | 6.3 MiB | `native/linux/arm64` |
-| [trzsz_1.2.1_linux_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_aarch64.tar.gz) | 6.1 MiB | `native/linux/arm64` |
-| [trzsz_1.2.1_linux_armv6.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv6.deb) | 6.4 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_armv6.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv6.rpm) | 6.6 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_armv6.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv6.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_armv7.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv7.deb) | 6.4 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_armv7.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv7.rpm) | 6.5 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_armv7.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_armv7.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [trzsz_1.2.1_linux_i386.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_i386.deb) | 6.5 MiB | `native/linux/x86` |
-| [trzsz_1.2.1_linux_i386.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_i386.rpm) | 6.7 MiB | `native/linux/x86` |
-| [trzsz_1.2.1_linux_i386.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_i386.tar.gz) | 6.5 MiB | `native/linux/x86` |
-| [trzsz_1.2.1_linux_loong64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_loong64.deb) | 6.5 MiB | `other` |
-| [trzsz_1.2.1_linux_loong64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_loong64.rpm) | 6.6 MiB | `other` |
-| [trzsz_1.2.1_linux_loong64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_loong64.tar.gz) | 6.4 MiB | `native/unknown` |
-| [trzsz_1.2.1_linux_mipsle.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_mipsle.deb) | 6.2 MiB | `other` |
-| [trzsz_1.2.1_linux_mipsle.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_mipsle.rpm) | 6.3 MiB | `other` |
-| [trzsz_1.2.1_linux_mipsle.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_mipsle.tar.gz) | 6.1 MiB | `native/unknown` |
-| [trzsz_1.2.1_linux_x86_64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.deb) | 6.8 MiB | `native/linux/x64` |
-| [trzsz_1.2.1_linux_x86_64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.rpm) | 7.0 MiB | `native/linux/x64` |
-| [trzsz_1.2.1_linux_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_linux_x86_64.tar.gz) | 6.7 MiB | `native/linux/x64` |
-| [trzsz_1.2.1_macos_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_macos_aarch64.tar.gz) | 6.5 MiB | `native/darwin/arm64` |
-| [trzsz_1.2.1_macos_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_macos_x86_64.tar.gz) | 7.0 MiB | `native/darwin/x64` |
-| [trzsz_1.2.1_windows_aarch64.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_aarch64.zip) | 6.5 MiB | `native/win/arm64` |
-| [trzsz_1.2.1_windows_i386.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_i386.zip) | 7.0 MiB | `native/win/x64` |
-| [trzsz_1.2.1_windows_x86_64.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.1/trzsz_1.2.1_windows_x86_64.zip) | 7.3 MiB | `native/win/x64` |
+| [trzsz_1.2.2_android_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_android_aarch64.tar.gz) | 6.6 MiB | `native/linux/arm64` |
+| [trzsz_1.2.2_checksums.txt](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_checksums.txt) | 2.7 KiB | `other` |
+| [trzsz_1.2.2_freebsd_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_freebsd_aarch64.tar.gz) | 6.2 MiB | `native/linux/arm64` |
+| [trzsz_1.2.2_freebsd_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_freebsd_x86_64.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [trzsz_1.2.2_linux_aarch64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_aarch64.deb) | 6.3 MiB | `native/linux/arm64` |
+| [trzsz_1.2.2_linux_aarch64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_aarch64.rpm) | 6.5 MiB | `native/linux/arm64` |
+| [trzsz_1.2.2_linux_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_aarch64.tar.gz) | 6.3 MiB | `native/linux/arm64` |
+| [trzsz_1.2.2_linux_armv6.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv6.deb) | 6.5 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_armv6.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv6.rpm) | 6.7 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_armv6.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv6.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_armv7.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv7.deb) | 6.5 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_armv7.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv7.rpm) | 6.7 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_armv7.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_armv7.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [trzsz_1.2.2_linux_i386.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_i386.deb) | 6.7 MiB | `native/linux/x86` |
+| [trzsz_1.2.2_linux_i386.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_i386.rpm) | 6.9 MiB | `native/linux/x86` |
+| [trzsz_1.2.2_linux_i386.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_i386.tar.gz) | 6.7 MiB | `native/linux/x86` |
+| [trzsz_1.2.2_linux_loong64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_loong64.deb) | 6.6 MiB | `other` |
+| [trzsz_1.2.2_linux_loong64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_loong64.rpm) | 6.8 MiB | `other` |
+| [trzsz_1.2.2_linux_loong64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_loong64.tar.gz) | 6.6 MiB | `native/unknown` |
+| [trzsz_1.2.2_linux_mipsle.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_mipsle.deb) | 6.3 MiB | `other` |
+| [trzsz_1.2.2_linux_mipsle.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_mipsle.rpm) | 6.5 MiB | `other` |
+| [trzsz_1.2.2_linux_mipsle.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_mipsle.tar.gz) | 6.3 MiB | `native/unknown` |
+| [trzsz_1.2.2_linux_x86_64.deb](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_x86_64.deb) | 6.9 MiB | `native/linux/x64` |
+| [trzsz_1.2.2_linux_x86_64.rpm](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_x86_64.rpm) | 7.1 MiB | `native/linux/x64` |
+| [trzsz_1.2.2_linux_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_linux_x86_64.tar.gz) | 6.9 MiB | `native/linux/x64` |
+| [trzsz_1.2.2_macos_aarch64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_macos_aarch64.tar.gz) | 6.6 MiB | `native/darwin/arm64` |
+| [trzsz_1.2.2_macos_x86_64.tar.gz](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_macos_x86_64.tar.gz) | 7.1 MiB | `native/darwin/x64` |
+| [trzsz_1.2.2_windows_aarch64.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_aarch64.zip) | 6.7 MiB | `native/win/arm64` |
+| [trzsz_1.2.2_windows_i386.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_i386.zip) | 7.2 MiB | `native/win/x64` |
+| [trzsz_1.2.2_windows_x86_64.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_x86_64.zip) | 7.4 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/trzsz-go). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.2.2` | ✅ latest |
 
 ## Improve this data
 
@@ -107,4 +115,4 @@ Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:38Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:07Z._
