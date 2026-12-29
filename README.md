@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,072 · **Forks**: 61 · **Open issues**: 72 · **Contributors**: 6
+- **Stars**: 1,073 · **Forks**: 61 · **Open issues**: 72 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 1 | 0 | 1 | 1 | 5 |
-| last60d | 2026-10-29 | 2 | 1 | 0 | 1 | 1 | 7 |
-| 90d | 2026-09-29 | 2 | 2 | 0 | 2 | 2 | 12 |
-| last180d | 2026-07-01 | 2 | 2 | 1 | 4 | 2 | 15 |
-| 360d | 2026-01-02 | 3 | 2 | 1 | 7 | 2 | 27 |
-| last720d | 2025-01-07 | 3 | 2 | 1 | 14 | 3 | 46 |
+| 30d | 2026-11-29 | 2 | 1 | 0 | 1 | 1 | 5 |
+| last60d | 2026-10-30 | 2 | 1 | 0 | 1 | 1 | 7 |
+| 90d | 2026-09-30 | 2 | 2 | 0 | 2 | 2 | 12 |
+| last180d | 2026-07-02 | 2 | 2 | 1 | 4 | 2 | 15 |
+| 360d | 2026-01-03 | 3 | 2 | 1 | 7 | 2 | 27 |
+| last720d | 2025-01-08 | 3 | 2 | 1 | 14 | 3 | 46 |
 
 ## Release assets
 
@@ -98,14 +98,6 @@ Lowest-scoring checks:
 | [trzsz_1.2.2_windows_i386.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_i386.zip) | 7.2 MiB | `native/win/x64` |
 | [trzsz_1.2.2_windows_x86_64.zip](https://github.com/trzsz/trzsz-go/releases/download/v1.2.2/trzsz_1.2.2_windows_x86_64.zip) | 7.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/trzsz-go). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.2.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trzsz-go` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -115,4 +107,4 @@ Install metadata for trzsz-go lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:07Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:41:08Z._
